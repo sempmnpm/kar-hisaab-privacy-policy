@@ -66,8 +66,8 @@ targeting.
 
 This policy may be updated when app features, advertising SDKs, or data
 practices change. Questions about privacy can be sent to
-**a.hdesk@outlook.com**.
+**arftechtips at outlook dot com**.
 
 ## Developer
 
-Kar Hisaab is published by **sempmnpm**.
+Kar Hisaab is published by **ARFTechTips**.
